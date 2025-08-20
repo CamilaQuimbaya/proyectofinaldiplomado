@@ -1,0 +1,24 @@
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+h1{
+    color: darkorchid;
+    background-color: lightpink;
+}
+
+p{
+    background-color: aqua;
+    width: 200px;
+    height: 100px;
+}
+
+
+a{
+    background-color: blueviolet;
+    color: aliceblue;
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+}
